@@ -49,7 +49,7 @@ Library-Management-Analysis-SQL-Project5/
 ├── libary_erd.png
 ├── Questions.sql           
 ├── README.md
-├── Spotify_Data_SQL_Analysis.sql
+├── Library_Data_SQL_Analysis.sql
 │
 
 ```
