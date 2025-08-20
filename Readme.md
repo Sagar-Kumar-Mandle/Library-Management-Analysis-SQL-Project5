@@ -6,6 +6,7 @@
 - [Project Structure](#project-structure)
 - [SQL Database](#sql-database)
     - [Database Schema](#database-schema)
+    - [ERD Diagram](#erd-diagram)
     - [Data Analysis](#data-analysis)
 - [Conclusion](#conclusion)
 - [Tools & Technologies](#tools--technologies)
@@ -191,7 +192,7 @@ SELECT * FROM return_status;
 ```
 
 
-- ERD Diagram
+### ERD Diagram
 
 ![ERD Diagram](libary_erd.png)
 
